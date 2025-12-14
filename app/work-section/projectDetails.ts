@@ -16,7 +16,7 @@ export const devProjects = [
     description:
       "SkyWatch is a convenient and user-friendly tool that allows you to quickly and easily check the current weather and forecast for the next 2 days in any city.",
     technologies: ["React", "CSS", "Chart.js"],
-    github: "https://github.com/victorcodess/weather-forecast-website",
+    github: "https://github.com/IamsibuCr7",
     demo: "https://sky-watch.vercel.app/",
     image: require(".//../../public/projects/skywatch-new.webp"),
     available: true,
@@ -27,7 +27,7 @@ export const devProjects = [
     description:
       "An image generator website that allows users to generate, combine, and download images.",
     technologies: ["React", "CSS", "Merge Images"],
-    github: "https://github.com/victorcodess/alpaca-image-generator",
+    github: "https://github.com/IamsibuCr7",
     demo: "http://alpaca-image-generator-beta.vercel.app",
     image: require(".//../../public/projects/alpaca-new.webp"),
     available: true,
@@ -38,7 +38,7 @@ export const devProjects = [
     description:
       "A website that reduces the length of your URL using Bit.ly's API",
     technologies: ["JavaScript", "CSS", "Bit.ly's API"],
-    github: "https://github.com/victorcodess/url-shortener",
+    github: "https://github.com/IamsibuCr7",
     demo: "https://url-shortener-nine-delta.vercel.app",
     image: require(".//../../public/projects/shortener-new.webp"),
     available: true,
@@ -49,7 +49,7 @@ export const devProjects = [
     description:
       "TMTM helps you find people who are headed to the same location as you, so you can share a ride and split the cost with them.",
     technologies: ["Material UI", "React", "Formik"],
-    github: "https://github.com/victorcodess/carpooling-service",
+    github: "https://github.com/IamsibuCr7",
     demo: "",
     image: require(".//../../public/projects/carpool-new.webp"),
     available: false,
@@ -60,7 +60,7 @@ export const devProjects = [
     description:
       "This is platform for Microsoft Learn Student Ambassadors to shorten links, append their sharing IDs and generate event certificates.",
     technologies: ["Next.js", "Next Auth", "Tailwind CSS"],
-    github: "https://github.com/msp-nigeria/mlsc.ng-frontend",
+    github: "https://github.com/IamsibuCr7",
     demo: "",
     image: require(".//../../public/projects/mlsc.png"),
     available: false,
@@ -74,7 +74,7 @@ export const designProjects = [
     description:
       "SkyWatch is a convenient and user-friendly tool that allows you to quickly and easily check the current.",
     technologies: ["UX Research", "UI Design", "Prototyping"],
-    github: "",
+    github: "https://github.com/IamsibuCr7",
     demo: "",
     image: "/_next/image?url=%2F..%2Fpublic%2Fprojects%2Fhsl.webp&w=1920&q=75",
     available: false,
@@ -96,7 +96,7 @@ export const designProjects = [
     description:
       "A website that reduces the length of your URL using Bit.ly's API",
     technologies: ["UX Research", "UI Design", "Prototyping"],
-    github: "",
+    github: "https://github.com/IamsibuCr7",
     demo: "",
     image:
       "/_next/image?url=%2F..%2Fpublic%2Fprojects%2Fcrown.webp&w=1920&q=75",
@@ -108,7 +108,7 @@ export const designProjects = [
     description:
       "TMTM helps you find people who are headed to the same location as you, so you can share a ride and split the cost with them.",
     technologies: ["UX Research", "UI Design", "Prototyping"],
-    github: "",
+    github: "https://github.com/IamsibuCr7",
     demo: "",
     image: "/_next/image?url=%2F..%2Fpublic%2Fprojects%2Ftiti.webp&w=1920&q=75",
     available: false,

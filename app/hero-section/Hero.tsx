@@ -4,7 +4,8 @@ import { monaSans } from "../fonts/monaSans";
 import { motion } from "framer-motion";
 import { imageAnimation, bodyAnimation } from "../animations/animations";
 import AnimatedWords from "../animations/AnimatedWords";
-import profile from "../../public/profile.webp";
+import profile from "../../public/IMG_20230505_090856.jpg";
+
 
 const Hero = () => {
   return (
@@ -19,7 +20,7 @@ const Hero = () => {
       <div className="absolute top-10 flex justify-between sm:w-[90%] lg:max-w-[1440px]">
         <div>
           <Link
-            href="https://drive.google.com/file/d/1wXiRUoNtjP3jxPnuFPj9gIbuOwouUfho/view"
+            href="https://drive.google.com/file/d/18wN4FI66mUiFiMFbuW0dhWBKLRB0wrFb/view?usp=sharing"
             target="_blank"
             aria-label="View Resume"
           >
@@ -34,7 +35,7 @@ const Hero = () => {
 
         <div className="flex gap-10 text-[#e4ded7] sm:gap-12 md:gap-14 lg:gap-14">
           <Link
-            href="https://github.com/victorcodess"
+            href="https://github.com/IamsibuCr7"
             target="_blank"
             aria-label="View GitHub Profile"
           >
@@ -46,7 +47,7 @@ const Hero = () => {
             </motion.p>
           </Link>
           <Link
-            href="https://www.linkedin.com/in/victor-williams-chukwudi/"
+            href="https://www.linkedin.com/in/contactsibani/"
             target="_blank"
             aria-label="View LinkedIn Profile"
           >
@@ -58,7 +59,7 @@ const Hero = () => {
             </motion.p>
           </Link>
           <Link
-            href="https://twitter.com/victorwill__"
+            href="https://x.com/sibu_mishra07"
             target="_blank"
             aria-label="View Twitter Profile"
           >
@@ -77,7 +78,7 @@ const Hero = () => {
           className={`relative flex flex-col items-center justify-center ${monaSans.className}   `}
         >
           <AnimatedWords
-            title="VICTOR WILLIAMS"
+            title="SIBU MISHRA"
             style="inline-block overflow-hidden pt-1 -mr-4 sm:-mr-5 md:-mr-7 lg:-mr-9 -mb-1 sm:-mb-2 md:-mb-3 lg:-mb-4"
           />
           <motion.div
@@ -108,12 +109,12 @@ const Hero = () => {
           <p className="z-50 text-center text-[16px] font-medium text-[#e4ded7] md:text-[20px] lg:text-left">
             Frontend Engineer and Product Designer, currently at{" "}
             <Link
-              href="https://crownbrandingagency.com/ "
+              href="https://www.tpnodl.com/"
               target="_blank"
               className="underline underline-offset-2 hover:no-underline"
               aria-label="Crown Branding Agency Website"
             >
-              Crown Branding Agency.
+              GV Electrical Pvt Ltd (TPNODL).
             </Link>
           </p>
         </motion.div>
@@ -123,8 +124,8 @@ const Hero = () => {
           variants={bodyAnimation}
         >
           <p className="text-right text-[16px] font-semibold text-[#e4ded7] md:text-[20px]">
-            Focused on interfaces and experiences, working remotely from Lagos,
-            Nigeria.
+            Focused on interfaces and experiences, working remotely from Odisha,
+            India.
           </p>
         </motion.div>
       </div>
