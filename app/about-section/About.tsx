@@ -36,7 +36,7 @@ const About = () => {
             />
             <AnimatedBody
               text={
-                "In addition to my work in software development, I’m also an active leader and member of tech communities on campus, including the Google Developer Student Clubs and Microsoft Learn Student Ambassadors."
+                "In addition to my work in software development, My goal is to settle in Japan; to achieve this, I am actively learning Japanese and pursuing data analysis skills.."
               }
             />
             <AnimatedBody
